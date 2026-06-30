@@ -7,11 +7,12 @@ This is a high-performance, real-time data visualization dashboard built with Ne
 **[View Live Dashboard →](https://data-visualization-dashboard-chi.vercel.app/dashboard)**
 
 [![Deployment Status](https://img.shields.io/badge/vercel-deployed-success)](https://data-visualization-dashboard-chi.vercel.app/dashboard)
-[![GitHub](https://img.shields.io/badge/github-repo-blue)](https://github.com/HirendraKurche/Data-Visualization-Dashboard)
+[![GitHub](https://img.shields.io/badge/github-repo-blue)](https://github.com/swamireddy742-a11y/InsightGrid)
 
 ## 🎯 Assignment Deliverables: 100% Complete
 
 **All requirements met:**
+
 - ✅ Next.js 15 App Router with TypeScript
 - ✅ 4 Canvas charts built from scratch (no libraries)
 - ✅ Real-time SSE streaming (Edge runtime)
@@ -34,17 +35,20 @@ To get a local copy up and running, follow these simple steps.
 ### Installation & Running
 
 1. **Clone the repository:**
+
    ```sh
    git clone <your-repo-url>
    cd performance-dashboard
    ```
 
 2. **Install dependencies:**
+
    ```sh
    npm install
    ```
 
 3. **Run the development server:**
+
    ```sh
    npm run dev
    ```
@@ -52,6 +56,7 @@ To get a local copy up and running, follow these simple steps.
    Open [http://localhost:9002/dashboard](http://localhost:9002/dashboard) with your browser to see the result.
 
 4. **Run the production build:**
+
    ```sh
    npm run build
    npm run start
@@ -70,12 +75,13 @@ To get a local copy up and running, follow these simple steps.
 See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed pre-deployment checklist and deployment instructions.
 
 **Quick deploy to Vercel:**
+
 ```sh
 npm i -g vercel
 vercel --prod
 ```
 
-##  Data-Visualization-Dashboard (Architecture)
+## Data-Visualization-Dashboard (Architecture)
 
 The application is built using the **Next.js 14 App Router**, leveraging a modern React architecture that emphasizes performance and scalability.
 
